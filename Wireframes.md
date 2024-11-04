@@ -28,3 +28,13 @@
 # View All Tags:
 ![Tags_view-all](https://github.com/user-attachments/assets/eba62c05-f53b-4720-a0eb-8d4cff801e0e)
 
+# Create A Task:
+![Task_Create](https://github.com/user-attachments/assets/f7142e93-ef46-4686-8aa0-5976e2a0a1d7)
+
+# View All Tasks:
+![Task_view-all](https://github.com/user-attachments/assets/e7a437c0-adfd-4a77-be85-6ebe0da03dec)
+
+# View A Task:
+![Task_view-one](https://github.com/user-attachments/assets/794eb9fa-eeab-4960-a1b5-4165aa2c2716)
+
+
